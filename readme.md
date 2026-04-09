@@ -11,7 +11,7 @@ Instituto Nacional de Ciência e Tecnologia projeto 406919/2022-4 Observatório 
 - Coordenador: [Prof. Dr. Marcos Roberto Benso]()
 - Geoprocessamento e desenvolvimento: [Dra. Ana Paula Frazão](https://orcid.org/0000-0002-0855-2200)
 - Geoprocessamento e desenvolvimento: [M.Sc. Edna Lizeth Higueira Castro](https://orcid.org/0009-0000-1180-4336)
-- Densenvolvimento conceitual: [Aline de Paiva Moreira](https://orcid.org/0000-0002-7683-6360)
+- Densenvolvimento conceitual: [Dra. Aline de Paiva Moreira](https://orcid.org/0000-0002-7683-6360)
 
  
 # Altlas de segurança Hídrica e Gestão Adaptativa: Monitoramento da Segurança Hídrica no Brasil
